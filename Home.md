@@ -1,7 +1,5 @@
 Welcome to the Amazon-reviews-sentiment-analysis wiki!
 
-Here's the content formatted for a GitHub wiki page:
-
 ---
 
 # Amazon Reviews Sentiment Analysis
